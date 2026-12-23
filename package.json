@@ -40,12 +40,12 @@
     "sisteransi": "^1.0.5"
   },
   "devDependencies": {
-    "@types/node": "^18.11.17",
+    "@types/node": "^24",
     "tap-spec": "^5.0.0",
     "tape": "^4.13.3",
     "typescript": "^4.9.4"
   },
   "engines": {
-    "node": ">= 14"
+    "node": ">= 24"
   }
 }
